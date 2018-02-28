@@ -1,3 +1,13 @@
 # promisified-aws-dyn!
 
-Schema
+AWS DynamoDB Helper to get started:
+
+Table Creation schema:
+ ```
+ code goes here...
+ ```
+
+Query & Scan schema:
+```
+code goes here
+```
